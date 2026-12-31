@@ -7,7 +7,6 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![Powered by Prompt Opinion](https://img.shields.io/badge/Powered%20by-Prompt%20Opinion%20A2A-blue)](https://promptopinion.ai)
 [![FHIR R4](https://img.shields.io/badge/FHIR-R4%20Compliant-orange)](https://hl7.org/fhir/R4/)
-[![Deployed on AWS](https://img.shields.io/badge/Deployed%20on-AWS%20Elastic%20Beanstalk-orange?logo=amazonaws)](https://aws.amazon.com/elasticbeanstalk/)
 
 <p align="center">
   <a href="https://youtu.be/yeunHP2bUFw">
@@ -201,10 +200,10 @@ For PAT-002: try selecting Option 2 (Cephalexin — flagged) after seeing result
 
 | Endpoint | Purpose |
 |---|---|
-| [`/health`](http://formulari-bridge-prod.eba-embxmfwu.us-east-1.elasticbeanstalk.com/health) | Server status |
-| [`/docs`](http://formulari-bridge-prod.eba-embxmfwu.us-east-1.elasticbeanstalk.com/docs) | FastAPI Swagger — all 11 tools with live testing |
-| [`/audit-dashboard`](http://formulari-bridge-prod.eba-embxmfwu.us-east-1.elasticbeanstalk.com/audit-dashboard) | HMAC audit trail — forensic/compliance view |
-| [`/analytics`](http://formulari-bridge-prod.eba-embxmfwu.us-east-1.elasticbeanstalk.com/analytics) | Operational intelligence — override patterns |
+| `/health` | Server status |
+| `/docs` | FastAPI Swagger — all 11 tools with live testing |
+| `/audit-dashboard` | HMAC audit trail — forensic/compliance view |
+| `/analytics` | Operational intelligence — override patterns |
 | `/fhir/Patient/{id}` | FHIR R4 patient bundle |
 | `/mcp/sse` | MCP SSE endpoint for Prompt Opinion |
 
