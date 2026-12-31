@@ -1,3 +1,5 @@
+> **Demo only. Uses dummy data. Not for medical use. Allergy and dose warnings are incomplete.**
+
 # Formulari Bridge 💊
 
 > **The 45-minute drug substitution phone loop, replaced with one second.**
@@ -8,18 +10,6 @@
 [![Deployed on AWS](https://img.shields.io/badge/Deployed%20on-AWS%20Elastic%20Beanstalk-orange?logo=amazonaws)](https://aws.amazon.com/elasticbeanstalk/)
 
 <p align="center">
-  <a href="http://formulari-bridge-prod.eba-embxmfwu.us-east-1.elasticbeanstalk.com/health">
-    <img src="https://img.shields.io/badge/Live%20Server%20%F0%9F%9F%A2-green?style=for-the-badge" alt="Live Server">
-  </a>
-  &nbsp;
-  <a href="http://formulari-bridge-prod.eba-embxmfwu.us-east-1.elasticbeanstalk.com/audit-dashboard">
-    <img src="https://img.shields.io/badge/Audit%20Dashboard-1D9E75?style=for-the-badge" alt="Audit Dashboard">
-  </a>
-  &nbsp;
-  <a href="http://formulari-bridge-prod.eba-embxmfwu.us-east-1.elasticbeanstalk.com/analytics">
-    <img src="https://img.shields.io/badge/Analytics-F59E0B?style=for-the-badge" alt="Analytics">
-  </a>
-  &nbsp;
   <a href="https://youtu.be/yeunHP2bUFw">
     <img src="https://img.shields.io/badge/Demo%20Video-red?style=for-the-badge&logo=youtube" alt="Demo Video">
   </a>

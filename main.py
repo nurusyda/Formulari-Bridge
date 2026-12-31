@@ -1498,6 +1498,18 @@ async def confirm_dispensing(req: ConfirmDispensingRequest):
     return result
 
 
+# ─── DEMO NOTICE ─────────────────────────────────────────────────────────────
+
+# Shown at the top of every web page. Same wording as the top of the README.
+DEMO_NOTICE_HTML = (
+    '<div role="note" style="background:#fef2f2;border:1px solid #d9363e;color:#991b1b;'
+    'border-radius:8px;padding:12px 16px;margin-bottom:20px;font-weight:600">'
+    "Demo only. Uses dummy data. Not for medical use. "
+    "Allergy and dose warnings are incomplete."
+    "</div>"
+)
+
+
 # ─── AUDIT DASHBOARD ─────────────────────────────────────────────────────────
 
 @app.get("/audit-dashboard", response_class=HTMLResponse)
@@ -1635,6 +1647,7 @@ async def audit_dashboard(job_id: str = Query(default="")):
 </style>
 </head>
 <body>
+{DEMO_NOTICE_HTML}
 <div style="display:flex;align-items:baseline;gap:8px;margin-bottom:4px">
   <h1>Formulari Bridge — Audit Dashboard</h1>
   <a href="/analytics" style="font-size:0.8rem;color:#1D9E75;text-decoration:none;margin-left:16px">→ Analytics</a>
@@ -2149,6 +2162,7 @@ async def analytics_dashboard():
 </style>
 </head>
 <body>
+{DEMO_NOTICE_HTML}
 <div style="display:flex;align-items:baseline;gap:8px;margin-bottom:4px">
   <h1>Formulari Bridge — Operational Intelligence</h1>
   <a href="/audit-dashboard" class="nav-link">→ Audit Dashboard</a>
